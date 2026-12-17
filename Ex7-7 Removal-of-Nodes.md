@@ -1,5 +1,4 @@
 # Ex7 Removal of Nodes with a Specific Value from a Linked List
-## DATE:14-11-2025
 ## AIM:
 To write a java  program that removes all nodes from a linked list whose value matches a given integer (val) and returns the new head of the modified linked list.
 
@@ -20,8 +19,8 @@ To write a java  program that removes all nodes from a linked list whose value m
 ```
 /*
 program that removes all nodes from a linked list whose value matches a given integer (val) and returns the new head of the modified linked list.
-Developed by: SINGAMALA VENKATA SAI KUMAR REDDY
-RegisterNumber: 212223230208
+Developed by: SUCHITRA NATH
+RegisterNumber: 212223220112
 
 */
 class RemoveNodes {
